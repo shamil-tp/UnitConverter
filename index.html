@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit Converter</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- <link rel="stylesheet" href="./styles/style.css"> -->
+</head>
+
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="col-6 offset-3 pt-5">
+                <div class="unit-converter__container bg-dark" style="border-radius: 10px;">
+                    <div class="converter__lists--container row">
+                        <div class="offset-4 col-4 p-2" style="background-color: transparent;">
+                            <div class="converter__lists bg-white">
+                                <!-- Example single danger button -->
+                                <div class="btn-group d-grid gap-2 fw-bold btn-group-white">
+                                    <button type="button" class="btn btn-white btn-block   text-dark dropdown-toggle"
+                                        data-bs-toggle="dropdown" aria-expanded="false" id="dropdown1">
+                                        Converter
+                                    </button>
+                                    <ul class="dropdown-menu text white">
+                                        <li><a class="dropdown-item" onclick="btnChanger('Length')">Length</a></li>
+                                        <li><a class="dropdown-item" onclick="btnChanger('Weight')">Weight</a></li>
+                                        <li><a class="dropdown-item" onclick="btnChanger('Temperature')">Temperature</a>
+                                        </li>
+                                        <li><a class="dropdown-item" onclick="btnChanger('Volume')">Volume</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row p-2">
+                        <div class="col-4">
+                            <div class="mb-3">
+                                <label for="exampleFormControlInput1" class="form-label">value</label>
+                                <input type="number" class="form-control" placeholder="Enter a unit" id="input__unit">
+                            </div>
+                        </div>
+                        <div class="col-4 offset-4">
+                            <div class="mb-3">
+                                <label for="exampleFormControlInput1" class="form-label">value</label>
+                                <input type="number" class="form-control" placeholder="Enter a unit" id="output__unit">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row p-2">
+                        <div class="col-4">
+                            <div class="mb-3">
+                                <div class="converter__lists bg-white">
+                                <!-- Example single danger button -->
+                                <div class="btn-group d-grid gap-2 fw-bold btn-group-white">
+                                    <button type="button" class="btn btn-white btn-block   text-dark dropdown-toggle"
+                                        data-bs-toggle="dropdown" aria-expanded="false" id="dropdown2">
+                                        Units
+                                    </button>
+                                    <ul class="dropdown-menu text white" id="dropdown2__ul">
+                                        
+                                    </ul>
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+                        <div class="col-4 offset-4">
+                            <div class="mb-3">
+                                <div class="converter__lists bg-white">
+                                <!-- Example single danger button -->
+                                <div class="btn-group d-grid gap-2 fw-bold btn-group-white">
+                                    <button type="button" class="btn btn-white btn-block   text-dark dropdown-toggle"
+                                        data-bs-toggle="dropdown" aria-expanded="false" id="dropdown3">
+                                        Units
+                                    </button>
+                                    <ul class="dropdown-menu text white" id="dropdown3__ul">
+                                    </ul>
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row p-2">
+                        <div class="col-6 offset-3">
+                            <div class="d-grid gap-2">
+                            <button type="button" class="btn btn-outline-warning" onclick="convert()">Convert</button>
+
+                            </div>
+                        </div>
+
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="./scripts/script.js"></script>
+</body>
+
+</html>
